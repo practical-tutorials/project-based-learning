@@ -731,12 +731,16 @@ class DomainLimiter:
     def acquire(self, domain):
         sem = self._sem(domain)
         sem.acquire()
-        with self._lock:
-            wait = self.min_interval - (time.monotonic() - self._last.get(domain, 0.0))
-        if wait > 0:
+        while True:
+            with self._lock:
+                now = time.monotonic()
+                last = self._last.get(domain)
+                if last is None or now - last >= self.min_interval:
+                    self._last[domain] = now
+                    return
+                wait = self.min_interval - (now - last)
+            # Another worker may claim the next start while this one sleeps.
             time.sleep(wait)
-        with self._lock:
-            self._last[domain] = time.monotonic()
 
     def release(self, domain):
         self._sems[domain].release()
