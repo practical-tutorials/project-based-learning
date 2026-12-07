@@ -96,7 +96,7 @@
     "redirect_to": null
   },
   "https|blog.bitsrc.io|/testing-your-react-app-with-puppeteer-and-jest-c72b3dfcde59|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-02",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -912,7 +912,7 @@
     "redirect_to": null
   },
   "https|hackclub.com|/workshops|": {
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -984,7 +984,7 @@
     "redirect_to": null
   },
   "https|hackhands.com|/building-instagram-clone-angularjs-satellizer-nodejs-mongodb|": {
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -1104,7 +1104,7 @@
     "redirect_to": null
   },
   "https|jguegant.github.io|//jguegant.github.io/blogs/tech/meta-crush-saga.html|": {
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "SUSPECT",
@@ -1261,7 +1261,7 @@
     "first_seen": "2026-07-04",
     "last_class": "OK",
     "last_status": 200,
-    "redirect_to": "https://rsci.app.link/wWUO7TN8SS?_p=c21429c79f1c66f1e7038cf9e9"
+    "redirect_to": "https://rsci.app.link/wWUO7TN8SS?_p=c11733dc99016ceee61d90fcecbd"
   },
   "https|linoscope.github.io|/writing-a-game-boy-emulator-in-ocaml|": {
     "consecutive_failures": 0,
@@ -2400,7 +2400,7 @@
     "redirect_to": "https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html"
   },
   "https|www.ashwinhariharan.tech|/blog/how-to-build-your-own-uber-for-x-app-part-2|": {
-    "consecutive_failures": 17,
+    "consecutive_failures": 18,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2408,7 +2408,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/how-to-build-your-own-uber-for-x-app|": {
-    "consecutive_failures": 17,
+    "consecutive_failures": 18,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2416,7 +2416,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/thinking-of-building-a-contact-tracing-application-heres-what-you-can-do-instead-part-2|": {
-    "consecutive_failures": 17,
+    "consecutive_failures": 18,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2424,7 +2424,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/thinking-of-building-a-contact-tracing-application-heres-what-you-can-do-instead|": {
-    "consecutive_failures": 17,
+    "consecutive_failures": 18,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2432,7 +2432,7 @@
     "redirect_to": null
   },
   "https|www.codewall.co.uk|/laravel-crud-demo-with-resource-controller-tutorial|": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "first_failed": "2026-11-23",
     "first_seen": "2026-07-04",
     "last_class": "SUSPECT",
@@ -2552,7 +2552,7 @@
     "redirect_to": null
   },
   "https|www.fullstackreact.com|/articles/react-tutorial-cloning-yelp|": {
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "first_failed": "2026-11-09",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2579,9 +2579,9 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
-    "redirect_to": "https://www.intertech.com/xamarin-tutorial-part-1-create-a-blank-app/"
+    "last_class": "BLOCKED",
+    "last_status": 403,
+    "redirect_to": null
   },
   "https|www.learnopencv.com|/average-face-opencv-c-python-tutorial|": {
     "consecutive_failures": 0,
@@ -3288,7 +3288,7 @@
     "redirect_to": "https://danielnouri.org/notes/2014/12/17/using-convolutional-neural-nets-to-detect-facial-keypoints-tutorial/"
   },
   "http|dev.stephendiehl.com|/fun|": {
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "first_failed": "2026-10-12",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3424,7 +3424,7 @@
     "redirect_to": null
   },
   "http|sahatyalkabov.com|/create-a-character-voting-app-using-react-nodejs-mongodb-and-socketio|": {
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3592,7 +3592,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-1-ethernet-arp|": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3600,7 +3600,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-2-ipv4-icmpv4|": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3608,7 +3608,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-3-tcp-handshake|": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3616,7 +3616,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-4-tcp-data-flow-socket-api|": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3624,7 +3624,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-5-tcp-retransmission|": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
