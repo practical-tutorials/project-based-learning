@@ -27,8 +27,8 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
+    "last_class": "BLOCKED",
+    "last_status": 401,
     "redirect_to": null
   },
   "https|austinmorlan.com|/posts/chip8_emulator|": {
@@ -96,7 +96,7 @@
     "redirect_to": null
   },
   "https|blog.bitsrc.io|/testing-your-react-app-with-puppeteer-and-jest-c72b3dfcde59|": {
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "first_failed": "2026-11-02",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -416,12 +416,12 @@
     "redirect_to": "https://codepr.github.io/posts/sol-mqtt-broker/"
   },
   "https|codequs.com|/p/S14jQ5UyG/build-a-distributed-streaming-system-with-apache-kafka-and-python|": {
-    "consecutive_failures": 0,
-    "first_failed": null,
+    "consecutive_failures": 1,
+    "first_failed": "2026-12-21",
     "first_seen": "2026-07-04",
-    "last_class": "OK",
+    "last_class": "SUSPECT",
     "last_status": 200,
-    "redirect_to": "https://bandarcity855.com/register/"
+    "redirect_to": null
   },
   "https|cs193p.sites.stanford.edu||": {
     "consecutive_failures": 0,
@@ -508,7 +508,7 @@
     "first_failed": null,
     "first_seen": "2026-07-04",
     "last_class": "OK",
-    "last_status": 200,
+    "last_status": 204,
     "redirect_to": null
   },
   "https|developer.mozilla.org|/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser|": {
@@ -912,7 +912,7 @@
     "redirect_to": null
   },
   "https|hackclub.com|/workshops|": {
-    "consecutive_failures": 25,
+    "consecutive_failures": 26,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -1104,7 +1104,7 @@
     "redirect_to": null
   },
   "https|jguegant.github.io|//jguegant.github.io/blogs/tech/meta-crush-saga.html|": {
-    "consecutive_failures": 25,
+    "consecutive_failures": 26,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "SUSPECT",
@@ -1251,8 +1251,8 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
+    "last_class": "BLOCKED",
+    "last_status": null,
     "redirect_to": null
   },
   "https|link.medium.com|/wWUO7TN8SS|": {
@@ -1261,7 +1261,7 @@
     "first_seen": "2026-07-04",
     "last_class": "OK",
     "last_status": 200,
-    "redirect_to": "https://rsci.app.link/wWUO7TN8SS?_p=c41c29c099057af1e21f90ffe8b5"
+    "redirect_to": "https://rsci.app.link/wWUO7TN8SS?_p=c11335dc99046deee01e86e3e9b1bd"
   },
   "https|linoscope.github.io|/writing-a-game-boy-emulator-in-ocaml|": {
     "consecutive_failures": 0,
@@ -2400,7 +2400,7 @@
     "redirect_to": "https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html"
   },
   "https|www.ashwinhariharan.tech|/blog/how-to-build-your-own-uber-for-x-app-part-2|": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2408,7 +2408,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/how-to-build-your-own-uber-for-x-app|": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2416,7 +2416,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/thinking-of-building-a-contact-tracing-application-heres-what-you-can-do-instead-part-2|": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2424,7 +2424,7 @@
     "redirect_to": null
   },
   "https|www.ashwinhariharan.tech|/blog/thinking-of-building-a-contact-tracing-application-heres-what-you-can-do-instead|": {
-    "consecutive_failures": 19,
+    "consecutive_failures": 20,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -2432,7 +2432,7 @@
     "redirect_to": null
   },
   "https|www.codewall.co.uk|/laravel-crud-demo-with-resource-controller-tutorial|": {
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "first_failed": "2026-11-23",
     "first_seen": "2026-07-04",
     "last_class": "SUSPECT",
@@ -2552,7 +2552,7 @@
     "redirect_to": null
   },
   "https|www.fullstackreact.com|/articles/react-tutorial-cloning-yelp|": {
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "first_failed": "2026-11-09",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3324,16 +3324,16 @@
     "first_failed": null,
     "first_seen": "2026-07-04",
     "last_class": "OK",
-    "last_status": 200,
-    "redirect_to": "https://javarevisited.blogspot.com/2015/06/how-to-create-http-server-in-java-serversocket-example.html"
+    "last_status": 204,
+    "redirect_to": null
   },
   "http|javilop.com|/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners|": {
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
-    "redirect_to": "https://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/"
+    "last_class": "BLOCKED",
+    "last_status": null,
+    "redirect_to": null
   },
   "http|joelmccracken.github.io|/entries/a-simple-web-app-in-rust-pt-1|": {
     "consecutive_failures": 0,
@@ -3363,9 +3363,9 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
-    "redirect_to": "https://lazyfoo.net/tutorials/SDL/"
+    "last_class": "BLOCKED",
+    "last_status": null,
+    "redirect_to": null
   },
   "http|mherman.org|/blog/2016/04/28/test-driven-development-with-node|": {
     "consecutive_failures": 0,
@@ -3424,7 +3424,7 @@
     "redirect_to": null
   },
   "http|sahatyalkabov.com|/create-a-character-voting-app-using-react-nodejs-mongodb-and-socketio|": {
-    "consecutive_failures": 25,
+    "consecutive_failures": 26,
     "first_failed": "2026-07-04",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3435,9 +3435,9 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
-    "redirect_to": "https://scottlilly.com/learn-c-by-building-a-simple-rpg-index/"
+    "last_class": "BLOCKED",
+    "last_status": null,
+    "redirect_to": null
   },
   "http|serverless-stack.com||": {
     "consecutive_failures": 0,
@@ -3531,16 +3531,16 @@
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
+    "last_class": "BLOCKED",
+    "last_status": 403,
     "redirect_to": null
   },
   "http|www.discoversdk.com|/blog/intro-to-angular-and-the-evolution-of-the-web|": {
     "consecutive_failures": 0,
     "first_failed": null,
     "first_seen": "2026-07-04",
-    "last_class": "OK",
-    "last_status": 200,
+    "last_class": "BLOCKED",
+    "last_status": 403,
     "redirect_to": null
   },
   "http|www.egghead.io||": {
@@ -3592,7 +3592,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-1-ethernet-arp|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3600,7 +3600,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-2-ipv4-icmpv4|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3608,7 +3608,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-3-tcp-handshake|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3616,7 +3616,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-4-tcp-data-flow-socket-api|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
@@ -3624,7 +3624,7 @@
     "redirect_to": null
   },
   "http|www.saminiir.com|/lets-code-tcp-ip-stack-5-tcp-retransmission|": {
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "first_failed": "2026-11-16",
     "first_seen": "2026-07-04",
     "last_class": "HARD_DEAD",
