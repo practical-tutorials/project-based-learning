@@ -331,6 +331,7 @@ To get started, simply fork this repo. Please refer to [CONTRIBUTING.md](CONTRIB
 ### Desktop Application:
 
 - [Build A Desktop Chat App with React and Electron](https://medium.freecodecamp.org/build-a-desktop-chat-app-with-react-electron-and-chatkit-744d168e6f2f)
+- [YiLianQianYan: local-first desktop AI assistant](https://github.com/GeWu-academy/YiLianQianYan)
 
 ### Miscellaneous:
 
