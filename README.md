@@ -331,6 +331,7 @@ To get started, simply fork this repo. Please refer to [CONTRIBUTING.md](CONTRIB
 ### Desktop Application:
 
 - [Build A Desktop Chat App with React and Electron](https://medium.freecodecamp.org/build-a-desktop-chat-app-with-react-electron-and-chatkit-744d168e6f2f)
+- [Argus: local-first workbench for authorized security research and SRC validation](https://github.com/shuhuNB515/Argus)
 
 ### Miscellaneous:
 
