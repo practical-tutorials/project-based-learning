@@ -458,11 +458,11 @@ def cmd_check_diff(args):
             continue
         if tag == "entry":
             _, depth, title, url, tail, extra_urls = kind
-            if url.startswith("http://"):
-                diags.append(Diagnostic(lineno, "E101", "error", f"new http:// link (use https:// if available): {url}"))
             if "youtu.be" in urlsplit(url).netloc.lower():
                 diags.append(Diagnostic(lineno, "W101", "warning", f"new youtu.be link -- consider full youtube.com URL: {url}"))
             for u in [url] + extra_urls:
+                if u.startswith("http://"):
+                    diags.append(Diagnostic(lineno, "E101", "error", f"new http:// link (use https:// if available): {u}"))
                 host = urlsplit(u).netloc.lower()
                 if host in URL_SHORTENER_DOMAINS:
                     diags.append(Diagnostic(lineno, "E102", "error", f"URL shortener domain not allowed: {host}"))
