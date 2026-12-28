@@ -338,6 +338,7 @@ To get started, simply fork this repo. Please refer to [CONTRIBUTING.md](CONTRIB
 - [Build Yourself a Redux](https://zapier.com/engineering/how-to-build-redux/)
 - [How to write your own Virtual DOM](https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060)
 - [Build A Realtime Serverless GraphQL API with WebSockets on AWS](https://andrewgriffithsonline.com/blog/serverless-websockets-on-aws/)
+- [sourceaudit: a local source code auditing tool with CLI, Node.js API, and MCP support](https://github.com/GeWu-academy/sourceaudit)
 
 ## Kotlin:
 
