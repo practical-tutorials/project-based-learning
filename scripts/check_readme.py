@@ -184,11 +184,6 @@ def normalize_url(url):
     return (p.scheme.lower(), p.netloc.lower(), path, p.query)
 
 
-def normalize_no_scheme(url):
-    _, netloc, path, query = normalize_url(url)
-    return (netloc, path, query)
-
-
 def load_url_set_file(path):
     out = set()
     try:
@@ -340,8 +335,11 @@ def parse_readme(text, allow_duplicates=None):
 
     # Duplicate URL detection (E005) + http/https variant warning (W102).
     by_key = {}
+    by_no_scheme = {}
     for e in doc.entries:
-        by_key.setdefault(normalize_url(e.url), []).append(e)
+        key = normalize_url(e.url)
+        by_key.setdefault(key, []).append(e)
+        by_no_scheme.setdefault(key[1:], []).append(e)
     for key, group in by_key.items():
         if len(group) > 1 and key not in allow_duplicates:
             lines_in_group = [e.line for e in group]
@@ -352,10 +350,9 @@ def parse_readme(text, allow_duplicates=None):
                     f"duplicate URL {e.url!r} (also on line(s) {', '.join(map(str, others))})",
                 ))
 
-    by_no_scheme = {}
-    for e in doc.entries:
-        by_no_scheme.setdefault(normalize_no_scheme(e.url), []).append(e)
-    for key, group in by_no_scheme.items():
+    for group in by_no_scheme.values():
+        if len(group) < 2:
+            continue
         schemes = {normalize_url(e.url)[0] for e in group}
         if len(schemes) > 1:
             lines_in_group = [e.line for e in group]
