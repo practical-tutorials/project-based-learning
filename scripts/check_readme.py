@@ -24,7 +24,7 @@ import socket
 import ssl
 import sys
 import threading
-import time
+import time, scheme
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timezone
 from html.parser import HTMLParser
