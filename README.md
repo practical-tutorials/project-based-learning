@@ -215,6 +215,7 @@ To get started, simply fork this repo. Please refer to [CONTRIBUTING.md](CONTRIB
 - [Build a Jupyter Notebook Extension](https://link.medium.com/wWUO7TN8SS)
 - [Build a Simple Weather App With Vanilla JavaScript](https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893)
 - [Build a Todo List App in JavaScript](https://github.com/dwyl/javascript-todo-list-tutorial)
+- [Build a Filterable Café Sales Dashboard with Vanilla JavaScript](https://github.com/jasonjin-ai/easy-vibe/blob/d84ef1498d0bbe3cd85db075b0603e48ef113f89/user-cases/dsh-explore/three-cafes/README.md)
 
 ## HTML and CSS:
 
