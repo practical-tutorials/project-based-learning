@@ -810,12 +810,20 @@ def load_state_file(path):
             data = json.load(fh)
     except FileNotFoundError:
         return {}
-    except json.JSONDecodeError as exc:
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
         print(f"warning: {path} is not valid JSON ({exc}); starting from empty state", file=sys.stderr)
         return {}
     if not isinstance(data, dict):
         print(f"warning: {path} did not contain a JSON object; starting from empty state", file=sys.stderr)
         return {}
+    for entry in data.values():
+        if not isinstance(entry, dict):
+            continue
+        count = entry.get("consecutive_failures", 0)
+        # bool subclasses int, but JSON true should not count as a strike.
+        if type(count) is not int or count < 0:
+            entry["consecutive_failures"] = 0
+            entry["first_failed"] = None
     return data
 
 
